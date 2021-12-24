@@ -59,3 +59,7 @@ func (p ProcessorName) FilterValue() string {
 go generate
 go build
 ```
+
+* You will get a binary with the name `sttr` in the base directory of the project.
+
+* Please make sure to write the test cases for your processor.
